@@ -44,3 +44,6 @@ body{background:var(--bg);color:var(--cream)}
 .tfi-grid .card-info h3{font-size:clamp(27px,3.5vw,43px)}
 .featured-art{background-image:linear-gradient(90deg,#10060988,#10060944),url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=2000&q=85")}
 @media(max-width:760px){.crossover-feature{height:540px}.crossover-copy{padding:55px 7%}.crossover-bottom{gap:15px;flex-direction:column}.tfi-grid .universe-card{height:380px}.brand-name{font-size:15px}}
+
+/* Make linked crossover panels behave as full block cards. */
+.universe-card,.crossover-feature{display:block}
