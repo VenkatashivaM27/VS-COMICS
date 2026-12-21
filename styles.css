@@ -107,25 +107,26 @@ body,.intro,.universes,.closing{color:#241d19}
 .text-link{color:#44372c}
 
 
-/* MULTI-DIRECTION TFI FILM TITLE BANNER */
-.tfi-hero{isolation:isolate}
-.film-title-streams{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;opacity:.76;mask-image:linear-gradient(90deg,transparent 0%,#000 9%,#000 91%,transparent 100%)}
-.film-stream{position:absolute;display:flex;overflow:hidden;white-space:nowrap;max-width:100%;filter:drop-shadow(0 4px 12px #24130c30)}
-.film-track{display:flex;align-items:center;gap:34px;width:max-content;animation:film-drift 48s linear infinite}
-.film-title{display:inline-block;font-weight:900;line-height:1;text-transform:uppercase;letter-spacing:1.5px;color:#7b241e;-webkit-text-stroke:.5px #f6e5c4;text-shadow:2px 3px 0 #e5c58c,4px 6px 12px #4c241b55;opacity:.42}
-.title-classic{font-family:Cinzel,serif;font-weight:800;letter-spacing:2px;color:#9b6b25;font-style:italic}
-.title-gold{font-family:Anton,sans-serif;letter-spacing:2px;color:#9a2524;transform:skew(-7deg)}
-.title-bold{font-family:Anton,sans-serif;letter-spacing:1px;color:#34231d;-webkit-text-stroke:1px #e4bd76}
-.title-modern{font-family:DM Sans,sans-serif;font-weight:900;letter-spacing:3px;color:#7d2029}
-.stream-top{top:7%;left:-8%;width:115%;transform:rotate(-7deg)}
-.stream-top .film-title{font-size:clamp(20px,3vw,42px)}
-.stream-right{right:-12%;top:17%;height:70%;width:75px;align-items:center;transform:rotate(90deg);transform-origin:center}
-.stream-right .film-track{animation-duration:39s;gap:28px}.stream-right .film-title{font-size:clamp(17px,2.2vw,30px)}
-.stream-left{left:-12%;top:28%;height:70%;width:75px;align-items:center;transform:rotate(-90deg);transform-origin:center}
-.stream-left .film-track{animation-direction:reverse;animation-duration:55s;gap:28px}.stream-left .film-title{font-size:clamp(17px,2.2vw,30px)}
-.stream-bottom{bottom:8%;left:-10%;width:120%;transform:rotate(5deg)}
-.stream-bottom .film-track{animation-direction:reverse;animation-duration:43s}.stream-bottom .film-title{font-size:clamp(20px,3vw,42px)}
-.hero-content{z-index:3}.hero-index,.hero-bottom{z-index:3}
-@keyframes film-drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media(max-width:760px){.film-title-streams{opacity:.48}.stream-top{top:5%}.stream-bottom{bottom:10%}.stream-right,.stream-left{width:45px}.film-track{gap:22px}.film-title{-webkit-text-stroke:.25px #f6e5c4}}
-@media(prefers-reduced-motion:reduce){.film-track{animation:none}}
+
+
+/* TFI TITLE WALL — redesigned cinematic marquee */
+.tfi-hero{isolation:isolate;background:#eee5d7}
+.tfI-title-wall{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;background:radial-gradient(ellipse at 50% 48%,#fff8eb38 0%,transparent 55%)}
+.title-lane{position:absolute;left:-12%;width:124%;overflow:hidden;white-space:nowrap;transform-origin:center;opacity:.82}
+.title-belt{display:flex;align-items:center;width:max-content;gap:18px;animation:title-belt-left 48s linear infinite}
+.wordmark{display:inline-flex;align-items:center;justify-content:center;padding:9px 17px 11px;border:1px solid currentColor;line-height:1;letter-spacing:1.2px;box-shadow:4px 5px 0 #5c35201c;white-space:nowrap}
+.w-classic{font:800 clamp(16px,2vw,27px) Cinzel,serif;color:#77501f;letter-spacing:2px;border-width:2px}
+.w-gold{font:400 clamp(20px,2.7vw,37px) Anton,sans-serif;color:#8c2724;letter-spacing:1.5px;background:#f3dfb8;border-color:#a87528;transform:skew(-5deg)}
+.w-heavy{font:900 clamp(18px,2.4vw,33px) Anton,sans-serif;color:#34231d;background:#d9c39a;border-color:#34231d;letter-spacing:2px}
+.w-red{font:900 clamp(17px,2.2vw,30px) 'DM Sans',sans-serif;color:#7e2028;letter-spacing:3px;border:2px solid #7e2028;background:#fffaf0}
+.lane-one{top:9%;transform:rotate(-5deg)}.lane-one .title-belt{animation-duration:58s}
+.lane-two{top:28%;transform:rotate(4deg)}.lane-two .title-belt{animation-name:title-belt-right;animation-duration:68s}
+.lane-three{bottom:25%;transform:rotate(-4deg)}.lane-three .title-belt{animation-duration:51s}
+.lane-four{bottom:7%;transform:rotate(5deg)}.lane-four .title-belt{animation-name:title-belt-right;animation-duration:62s}
+.wall-caption{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:12px;padding:9px 15px;background:#fffaf0e8;border:1px solid #a8752866;color:#754a19;font:800 8px 'DM Sans',sans-serif;letter-spacing:2px;box-shadow:0 8px 30px #4c2c171a}
+.wall-caption i{width:25px;height:1px;background:#a87528}
+@keyframes title-belt-left{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes title-belt-right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.hero-shade{z-index:2}.hero-content{z-index:4}.hero-index,.hero-bottom{z-index:4}
+@media(max-width:760px){.title-lane{width:150%;left:-25%}.lane-one{top:10%}.lane-two{top:29%}.lane-three{bottom:27%}.lane-four{bottom:9%}.title-belt{gap:10px}.wordmark{padding:7px 10px 8px}.wall-caption{top:51%;font-size:7px;letter-spacing:1px;white-space:nowrap}.tfI-title-wall{opacity:.72}}
+@media(prefers-reduced-motion:reduce){.title-belt{animation:none}}
