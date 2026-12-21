@@ -13,3 +13,13 @@
 .profile-copy dd{color:#51463c}
 .character-note{background:#eee5d7;border-top-color:#c6a56e}
 .character-note p{color:#756b60}
+
+
+/* FINAL LIGHT-THEME CONTRAST PASS */
+.characters-hero .section-kicker{color:#805619}
+.profile-copy h2{color:#241d19}
+.profile-copy>p{color:#5f5146}
+.profile-copy dt{color:#805619}
+.profile-copy dd{color:#34291f}
+.profile-copy>a{color:#84252c}
+.character-note p{color:#51463d}
