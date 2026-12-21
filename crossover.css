@@ -26,3 +26,10 @@
 .duel-card h2{color:#241d19}
 .duel-card p{color:#51463d}
 .event-status .section-kicker,.event-status span{color:#805619}
+
+
+/* SMALL-TEXT READABILITY — LIGHT THEME */
+.back-link,.cross-hero .eyebrow,.cross-sub{color:#70470f!important;font-weight:800}
+.duel-card span,.duel-card b{color:#7e2028!important;font-weight:800}
+.event-status .section-kicker,.event-status span{color:#70470f!important;font-weight:800}
+.gold-note{color:#70470f!important}
