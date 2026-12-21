@@ -47,3 +47,31 @@ body{background:var(--bg);color:var(--cream)}
 
 /* Make linked crossover panels behave as full block cards. */
 .universe-card,.crossover-feature{display:block}
+
+
+/* LIGHT PREMIUM THEME */
+:root{--bg:#f6f1e8;--panel:#fffdf8;--gold:#a87528;--cream:#241d19;--muted:#756b60;--line:#4b38251f;--red:#7e2028}
+body{background:var(--bg);color:var(--cream)}
+.site-header{background:#fffdf8;border-bottom:1px solid #6e4d2526}
+.brand-mark{background:linear-gradient(145deg,#f0d99c,#b8873e);color:#281b12}
+.brand-name{color:#241d19}.brand-name span{color:#95651f}
+.nav-links{color:#51473e}.nav-links>a:hover,.text-link:hover{color:#8a252c}
+.nav-cta{background:#7e2028;color:#fff8ed;border:1px solid #7e2028}
+.hero{background:#eee5d7}.hero-art{filter:saturate(.72) brightness(1.02)}
+.hero-shade{background:linear-gradient(90deg,#f6f1e8f5 0%,#f6f1e8e8 32%,#f6f1e899 68%,#f6f1e855),linear-gradient(0deg,#f6f1e8 0%,transparent 28%)}
+.hero h1,.featured-content h2,.closing h2{color:#261d18;text-shadow:none}
+.hero h1 em,.featured-content h2 em,.closing h2 em{color:#8a252c;text-shadow:none}
+.hero-copy,.text-link{color:#55483d}.hero-index{color:#8a252c}.hero-index i{background:#8a252c}
+.hero-bottom{color:#6b5d50}
+.eyebrow,.section-kicker,.card-type,.featured-label{color:#93651f}
+.button-gold{background:linear-gradient(135deg,#e8cf91,#c18a3b);color:#281b12}
+.intro,.universes,.closing{background:#f6f1e8}
+.intro-grid>p,.section-heading>p{color:#756b60}
+.universe-card{background:#e8dfd1;border:1px solid #b58a4b55}
+.universe-card:after{background:linear-gradient(0deg,#201713dc 0%,#20171370 45%,#20171305 100%)}
+.card-status{background:#fffaf0dd;color:#6e4b20;border-color:#a8752877}
+.featured-overlay{background:linear-gradient(90deg,#f6f1e8ed 0%,#f6f1e8c9 40%,#f6f1e833 100%)}
+.featured-copy{color:#5f5146}.featured-note{color:#6e4b20}
+.footer{background:#eee6d9;border-top-color:#9c7b4a44}
+.footer>p,.footer>span{color:#756b60}
+@media(max-width:760px){.nav-links{background:#fffdf8}.hero-shade{background:linear-gradient(90deg,#f6f1e8ed,#f6f1e899),linear-gradient(0deg,#f6f1e8,transparent 35%)}}
