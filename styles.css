@@ -22,3 +22,17 @@
 @media(max-width:700px){.hero-prabhas{right:-10%;width:70vw;height:62%;opacity:.62}.hero-prabhas figcaption{display:none}.hero-content{max-width:100%;position:relative}.hero{min-height:760px}.hero-content h1{font-size:clamp(58px,16vw,88px)}}
 
 .hero-prabhas{overflow:visible}.hero-prabhas.saaho-hero{height:99%;width:min(38vw,470px);right:8%;bottom:-1%}.hero-prabhas .prabhas-vector{display:block;max-width:100%;object-fit:contain}.hero-prabhas figcaption{z-index:2}
+
+
+/* VS COMICS unified interior-page system — midnight / electric blue / silver */
+:root{color-scheme:dark;--bg:#060d1a;--surface:#0c1a2d;--surface2:#132943;--gold:#4da3ff;--gold2:#c9e0ff;--red:#174b83;--cream:#eef5ff;--muted:#a9bad0;--line:#4da3ff55}
+body{background:radial-gradient(ellipse at 50% -15%,#12345a 0,transparent 42%),#060d1a;color:#eef5ff}
+.site-header{background:rgba(5,13,26,.94);border-bottom:1px solid #4da3ff66;box-shadow:0 8px 30px #0005}
+.brand-mark{background:linear-gradient(145deg,#e4f1ff,#4da3ff);color:#061326;box-shadow:0 0 18px #4da3ff55}
+.nav-links a:hover,.nav-links a.active{color:#8fc8ff;text-shadow:0 0 14px #4da3ff88}
+.nav-cta,.button-primary{background:linear-gradient(135deg,#1762a5,#0c2b50);border:1px solid #75baff;color:#f4f9ff;box-shadow:0 0 18px #247ac733}
+.hero,.page-hero,.section-dark{background:radial-gradient(ellipse at 78% 35%,#164b7b55,transparent 38%),linear-gradient(130deg,#071326,#0b1d34 58%,#06101e)}
+.card,.universe-card,.feature-card,.character-card{background:linear-gradient(145deg,#122944,#091729);border:1px solid #4da3ff55;box-shadow:0 16px 40px #0004}
+.card:hover,.universe-card:hover,.feature-card:hover,.character-card:hover{border-color:#9bd0ff;box-shadow:0 0 24px #4da3ff33}
+footer,.site-footer{background:#040a14;border-top:1px solid #4da3ff55;color:#a9bad0}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #9bd0ff;outline-offset:3px}
