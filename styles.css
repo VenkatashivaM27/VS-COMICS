@@ -154,3 +154,27 @@ body{background:var(--bg);color:var(--cream)}.site-header{background:#080d18ed;b
 .hero-portrait-stage:after{content:"";position:absolute;inset:5% 0 0;background:radial-gradient(ellipse at center,#f2bd5520,transparent 65%);z-index:1}
 @media(max-width:760px){.hero-portrait-stage{top:auto;bottom:115px;left:4%;right:4%;width:92%;height:37%;opacity:.95}.portrait-one{width:34%;height:88%;left:32%;top:0}.portrait-two{width:27%;height:72%;left:5%;top:18%}.portrait-three{width:27%;height:72%;right:5%;top:15%}.portrait-four{width:21%;height:52%;left:40%;bottom:-2%}.portrait-label{right:0;bottom:-8px;font-size:6px;padding:7px 8px}.hero-content{padding-bottom:310px}.hero-roster{bottom:68px}}
 @media(prefers-reduced-motion:reduce){.hero-portrait{animation:none}}
+
+
+/* PREMIUM INDIAN CINEMA THEME — black, antique gold, vermilion */
+:root{--bg:#100b08;--panel:#1b120d;--gold:#d6ad62;--cream:#f7edda;--muted:#c0ad96;--line:#d6ad6233;--red:#8d2822}
+body{background:#100b08;color:#f7edda}
+.site-header{background:#100b08f5;border-bottom:1px solid #d6ad6244}
+.brand-mark{background:linear-gradient(145deg,#f4d99a,#a66a27);color:#211208;border:1px solid #f5d99c;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);transform:none}
+.brand-name span,.eyebrow,.section-kicker,.card-type,.featured-label{color:#d6ad62}
+.nav-links{color:#eadcc6}
+.nav-cta{background:#84251f;border:1px solid #c77b52;color:#fff1dc}
+.hero,.tfi-hero{background:#100b08}
+.tfi-hero .hero-art{background-image:linear-gradient(90deg,#160b08aa,#160b0844),radial-gradient(ellipse at 70% 40%,#8c4b2444,transparent 55%),linear-gradient(125deg,#21130c,#0e0907 65%,#3b1b12);filter:saturate(.8) contrast(1.08)}
+.hero-shade{background:linear-gradient(90deg,#100b08 0%,#100b08e8 32%,#100b0870 75%,#100b0840),linear-gradient(0deg,#100b08 0%,transparent 30%)}
+.hero h1,.featured-content h2,.closing h2,.card-info h3{font-family:Anton,Cinzel,serif}
+.hero h1 em,.featured-content h2 em,.closing h2 em{color:#d6ad62;text-shadow:0 0 28px #a34b2733}
+.button-gold{background:linear-gradient(135deg,#f0d18a,#b98239);color:#211309}
+.button-gold:hover{background:#f3d99e}
+.universe-card{background:#1b120d;border:1px solid #d6ad6244}
+.universe-card:after{background:linear-gradient(0deg,#100906f5 0%,#10090699 48%,#10090620 100%)}
+.card-status{background:#170c08cc;border-color:#d6ad6277}
+.card-status.live{color:#e8c47d;border-color:#d6ad62}
+.featured-art{background-image:radial-gradient(ellipse at 70% 40%,#8d4d2844,transparent 55%),linear-gradient(125deg,#29170d,#100b08 70%,#4a2115)}
+.featured-overlay{background:linear-gradient(90deg,#100b08f5 0%,#100b08d9 42%,#100b0855 100%)}
+.footer{background:#0b0705;border-top-color:#d6ad6244}
