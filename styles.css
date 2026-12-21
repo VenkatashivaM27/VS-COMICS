@@ -75,3 +75,17 @@ body{background:var(--bg);color:var(--cream)}
 .footer{background:#eee6d9;border-top-color:#9c7b4a44}
 .footer>p,.footer>span{color:#756b60}
 @media(max-width:760px){.nav-links{background:#fffdf8}.hero-shade{background:linear-gradient(90deg,#f6f1e8ed,#f6f1e899),linear-gradient(0deg,#f6f1e8,transparent 35%)}}
+
+
+/* FINAL LIGHT-THEME CONTRAST PASS */
+body,.intro,.universes,.closing{color:#241d19}
+.intro h2,.section-heading h2,.closing h2{color:#241d19}
+.card-info h3{color:#fff8ed}
+.card-info>p:not(.card-type){color:#f5eadb}
+.card-status{color:#5c3d1d;background:#fffaf0f2}
+.card-status.live{color:#744b13}
+.featured-content h2{color:#241d19}
+.featured-copy{color:#51463d}
+.featured-label,.section-kicker,.eyebrow{color:#805619}
+.footer .brand-name{color:#241d19}
+@media(max-width:760px){.nav-links a{color:#34291f}.nav-links .nav-cta{color:#fff8ed}}
