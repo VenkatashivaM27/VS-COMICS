@@ -105,3 +105,27 @@ body,.intro,.universes,.closing{color:#241d19}
 .brand-name span{color:#805619!important}
 .nav-links{color:#40362d}
 .text-link{color:#44372c}
+
+
+/* MULTI-DIRECTION TFI FILM TITLE BANNER */
+.tfi-hero{isolation:isolate}
+.film-title-streams{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;opacity:.76;mask-image:linear-gradient(90deg,transparent 0%,#000 9%,#000 91%,transparent 100%)}
+.film-stream{position:absolute;display:flex;overflow:hidden;white-space:nowrap;max-width:100%;filter:drop-shadow(0 4px 12px #24130c30)}
+.film-track{display:flex;align-items:center;gap:34px;width:max-content;animation:film-drift 48s linear infinite}
+.film-title{display:inline-block;font-weight:900;line-height:1;text-transform:uppercase;letter-spacing:1.5px;color:#7b241e;-webkit-text-stroke:.5px #f6e5c4;text-shadow:2px 3px 0 #e5c58c,4px 6px 12px #4c241b55;opacity:.42}
+.title-classic{font-family:Cinzel,serif;font-weight:800;letter-spacing:2px;color:#9b6b25;font-style:italic}
+.title-gold{font-family:Anton,sans-serif;letter-spacing:2px;color:#9a2524;transform:skew(-7deg)}
+.title-bold{font-family:Anton,sans-serif;letter-spacing:1px;color:#34231d;-webkit-text-stroke:1px #e4bd76}
+.title-modern{font-family:DM Sans,sans-serif;font-weight:900;letter-spacing:3px;color:#7d2029}
+.stream-top{top:7%;left:-8%;width:115%;transform:rotate(-7deg)}
+.stream-top .film-title{font-size:clamp(20px,3vw,42px)}
+.stream-right{right:-12%;top:17%;height:70%;width:75px;align-items:center;transform:rotate(90deg);transform-origin:center}
+.stream-right .film-track{animation-duration:39s;gap:28px}.stream-right .film-title{font-size:clamp(17px,2.2vw,30px)}
+.stream-left{left:-12%;top:28%;height:70%;width:75px;align-items:center;transform:rotate(-90deg);transform-origin:center}
+.stream-left .film-track{animation-direction:reverse;animation-duration:55s;gap:28px}.stream-left .film-title{font-size:clamp(17px,2.2vw,30px)}
+.stream-bottom{bottom:8%;left:-10%;width:120%;transform:rotate(5deg)}
+.stream-bottom .film-track{animation-direction:reverse;animation-duration:43s}.stream-bottom .film-title{font-size:clamp(20px,3vw,42px)}
+.hero-content{z-index:3}.hero-index,.hero-bottom{z-index:3}
+@keyframes film-drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:760px){.film-title-streams{opacity:.48}.stream-top{top:5%}.stream-bottom{bottom:10%}.stream-right,.stream-left{width:45px}.film-track{gap:22px}.film-title{-webkit-text-stroke:.25px #f6e5c4}}
+@media(prefers-reduced-motion:reduce){.film-track{animation:none}}
