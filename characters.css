@@ -37,3 +37,17 @@
 
 /* HERO ROSTER PAGE — fan hall of fame */
 .characters-hero{padding:100px 9% 80px;background:radial-gradient(ellipse at 85% 20%,#254f77 0%,transparent 35%),linear-gradient(125deg,#0a1223,#111d33 70%);border-bottom:1px solid #f2bd5544}.characters-hero h1{font:400 clamp(58px,8vw,100px)/.9 Anton,sans-serif;color:#fff}.characters-hero h1 em{color:#f2bd55}.characters-hero p{color:#d0d9e6;max-width:650px;line-height:1.9}.roster-cloud{display:flex;flex-wrap:wrap;gap:10px;margin-top:35px}.roster-cloud span{padding:9px 13px;border:1px solid #f2bd5577;background:#0a1427;color:#f5e8cb;font:400 13px Anton,sans-serif;letter-spacing:1px}.roster-section{padding-top:75px;padding-bottom:65px}.roster-section h2{font:400 clamp(38px,5vw,58px)/1 Anton,sans-serif;color:#fff;margin:18px 0}.roster-section h2 em{color:#f2bd55}.roster-intro{color:#b9c5d5;font-size:13px;line-height:1.8;max-width:650px;margin-bottom:28px}.roster-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.roster-card{min-height:165px;padding:24px;background:linear-gradient(145deg,#15243a,#0d1628);border:1px solid #f2bd5544;position:relative;overflow:hidden}.roster-card:after{content:"";position:absolute;width:100px;height:100px;border:1px solid #f2bd5522;border-radius:50%;right:-40px;top:-40px}.roster-card span{font-size:8px;letter-spacing:2px;color:#f2bd55;font-weight:900}.roster-card h3{font:400 clamp(19px,2vw,26px) Anton,sans-serif;color:#fff;margin:15px 0 8px}.roster-card p{font-size:11px;color:#bdc8d7;margin:0}.character-note{background:#050912;border-top:1px solid #f2bd5544}.character-note p{color:#b7c2d2}@media(max-width:760px){.characters-hero{padding:75px 7%}.roster-grid{grid-template-columns:1fr 1fr}.roster-card{padding:18px;min-height:150px}.roster-card h3{font-size:20px}}@media(max-width:440px){.roster-grid{grid-template-columns:1fr}}
+
+
+/* PREMIUM INDIAN CINEMA — character directory */
+.characters-hero{background:radial-gradient(ellipse at 78% 18%,#8a4a2c55,transparent 38%),linear-gradient(125deg,#21130d,#100b08 68%,#3a1b12);border-bottom:1px solid #d6ad6255}
+.characters-hero h1{color:#f7edda}.characters-hero h1 em{color:#d6ad62}
+.characters-hero p,.roster-intro{color:#d0bda5}
+.roster-cloud span{background:#1b120d;border:1px solid #d6ad6277;color:#f4e4c8}
+.roster-section h2,.roster-card h3{color:#f7edda}
+.roster-section h2 em,.roster-card span{color:#d6ad62}
+.roster-card{background:linear-gradient(145deg,#2a180f,#120b08 78%);border:1px solid #d6ad6244}
+.roster-card p{color:#d0bda5}
+.roster-card:after{border-color:#d6ad6233}
+.character-note{background:#0b0705;border-top:1px solid #d6ad6244}
+.character-note p{color:#c0ad96!important}
