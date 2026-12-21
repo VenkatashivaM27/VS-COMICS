@@ -14,3 +14,15 @@
 .duel-card p{color:#65574b}
 .event-status{background:#eee5d7;border-top-color:#c6a56e}
 .event-status span{color:#8a6228}
+
+
+/* FINAL LIGHT-THEME CONTRAST PASS */
+.cross-content .eyebrow,.cross-sub,.back-link{color:#805619}
+.cross-hero h1{color:#241d19}
+.cross-lede{color:#51463d}
+.event-grid h2,.event-status h2{color:#241d19}
+.event-grid p,.event-status p{color:#51463d}
+.duel-card{color:#241d19}
+.duel-card h2{color:#241d19}
+.duel-card p{color:#51463d}
+.event-status .section-kicker,.event-status span{color:#805619}
