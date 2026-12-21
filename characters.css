@@ -23,3 +23,13 @@
 .profile-copy dd{color:#34291f}
 .profile-copy>a{color:#84252c}
 .character-note p{color:#51463d}
+
+
+/* SMALL-TEXT READABILITY — LIGHT THEME */
+.characters-hero .section-kicker{color:#70470f!important}
+.profile-art span{color:#7d251e!important;font-weight:700}
+.profile-copy .section-kicker{color:#70470f!important}
+.profile-copy dt{color:#70470f!important;font-weight:800}
+.profile-copy dd{color:#34291f!important}
+.profile-copy>a{color:#7e2028!important;font-weight:800}
+.character-note p{color:#51463d!important}
