@@ -99,3 +99,39 @@
 .modal-status{display:inline-block;margin-top:12px;padding:8px 11px;border:1px solid #f2bd5577;color:#f2bd55;font-size:8px;letter-spacing:1px}
 @media(max-width:900px){.comic-grid{grid-template-columns:1fr}.comic-card{max-width:700px}.library-orbit{right:-22%;opacity:.6}}
 @media(max-width:600px){.library-intro{padding-top:75px;padding-bottom:80px}.library-heading{align-items:flex-start;gap:20px}.library-count{flex-direction:column;align-items:flex-end;gap:2px}.library-toolbar{align-items:stretch;flex-direction:column}.library-filters{display:grid;grid-template-columns:repeat(3,1fr)}.filter-btn{padding:10px 6px}.comic-card{grid-template-columns:115px minmax(0,1fr);min-height:300px}.comic-cover{min-height:300px;padding:12px}.cover-title{font-size:30px}.comic-card-body{padding:16px 12px}.comic-card-body h3{font-size:20px;margin:16px 0 7px}.comic-card-actions{flex-wrap:wrap}.card-btn{padding:9px 8px;font-size:7px}.download-btn{padding:4px 8px}.feature-grid{grid-template-columns:1fr}.reader-features{padding:75px 0}.modal-panel{padding:30px 23px}}
+
+
+/* PREMIUM INDIAN CINEMA — comic library */
+.library-hero{background:radial-gradient(ellipse at 78% 30%,#8b4b2d66,transparent 40%),linear-gradient(125deg,#21130d,#100b08 65%,#3a1b12)}
+.library-hero .cross-bg{background:linear-gradient(90deg,#100b08f5,#100b08b8 62%,#100b0840),linear-gradient(0deg,#100b08,transparent 30%)}
+.library-hero h1{color:#f7edda}.library-hero h1 em{color:#d6ad62}
+.library-hero .cross-sub,.library-hero .back-link{color:#e0bd78}
+.library-hero .cross-lede{color:#d0bda5}
+.library-orbit{border-color:#d6ad6255;box-shadow:0 0 90px #9b542533}
+.library-heading h2,.reader-features h2,.publish-note h2{color:#f7edda}
+.library-heading h2 em,.reader-features h2 em,.publish-note h2 em{color:#d6ad62}
+.library-heading p,.library-count{color:#c0ad96}
+.library-count strong{color:#d6ad62}
+.library-search{border-color:#d6ad6255;background:#1b120d;color:#d6ad62}
+.library-search input{color:#f7edda}.library-search input::placeholder{color:#aa9883}
+.filter-btn{border-color:#d6ad6255;background:#1b120d;color:#e5d6bf}
+.filter-btn.active,.filter-btn:hover{background:#d6ad62;color:#1a100a;border-color:#d6ad62}
+.comic-card{background:#1b120d;border-color:#d6ad6255}
+.comic-card:hover{border-color:#e5c47e}
+.comic-cover{background:radial-gradient(circle at 50% 38%,#a35b35,#3b2116 60%,#100b08)}
+.cover-universe{background:radial-gradient(circle at 50% 35%,#8a4a2d,#422318 58%,#100b08)}
+.cover-kicker,.cover-bottom{color:#f0d18b}
+.cover-title em{color:#e0b965}
+.comic-meta{color:#e0b965}
+.status-pill{border-color:#d6ad6277}.status-pill.development{color:#e0b965}
+.comic-card-body h3{color:#f7edda}.comic-card-body>p{color:#c0ad96}
+.card-btn,.download-btn{border-color:#d6ad6288;color:#e0b965}
+.card-btn:hover{background:#d6ad62;color:#1a100a}
+.empty-state{border-color:#d6ad6266;color:#c0ad96}
+.reader-features{background:#1a100b;border-color:#d6ad6233}
+.feature-grid article{background:#100b08;border-color:#d6ad6244}
+.feature-icon{color:#d6ad62}.feature-grid h3{color:#f7edda}
+.feature-grid p,.publish-note p{color:#c0ad96}
+.modal-panel{background:#1b120d;border-color:#d6ad6299}
+.modal-panel h2{color:#f7edda}.modal-panel p{color:#d0bda5}
+.modal-status{border-color:#d6ad6288;color:#e0b965}
