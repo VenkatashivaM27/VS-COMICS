@@ -89,3 +89,19 @@ body,.intro,.universes,.closing{color:#241d19}
 .featured-label,.section-kicker,.eyebrow{color:#805619}
 .footer .brand-name{color:#241d19}
 @media(max-width:760px){.nav-links a{color:#34291f}.nav-links .nav-cta{color:#fff8ed}}
+
+
+/* SMALL-TEXT READABILITY — LIGHT THEME */
+:root{--muted:#5f554b;--line:#6f58402b}
+.eyebrow,.section-kicker,.card-type,.featured-label{color:#70470f!important}
+.hero-bottom,.hero-index,.featured-note{color:#4d3824!important}
+.card-number{color:#fff!important;text-shadow:0 2px 8px #000,0 0 3px #000}
+.card-status{color:#543512!important;border-color:#9a6b2e!important;background:#fffaf0f5!important}
+.card-status.live{color:#70470f!important}
+.card-type{font-weight:800;text-shadow:0 1px 2px #21150d}
+.card-info>p:not(.card-type){color:#fff8ed!important;text-shadow:0 1px 3px #000}
+.card-explore{color:#f0c875!important;text-shadow:0 1px 3px #000}
+.footer>p,.footer>span{color:#51463d!important}
+.brand-name span{color:#805619!important}
+.nav-links{color:#40362d}
+.text-link{color:#44372c}
